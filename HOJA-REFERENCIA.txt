@@ -1,0 +1,121 @@
+═══════════════════════════════════════════════════════════════
+                    📦 POS LITE - HOJA DE REFERENCIA
+                        (Imprimir y entregar al cliente)
+═══════════════════════════════════════════════════════════════
+
+🚀 CÓMO INICIAR EL SISTEMA
+──────────────────────────────────────────────────────────────
+1. Doble click en: iniciar.bat
+2. Se abrirá el navegador automáticamente
+3. ¡Listo para usar!
+
+⚠️  Para cerrar: Presiona Ctrl+C en la ventana negra
+
+
+📊 ACCESOS RÁPIDOS
+──────────────────────────────────────────────────────────────
+Dashboard       → Ver ventas y reportes del día
+Vender          → Hacer una venta
+Productos       → Ver/agregar/editar productos
+Entrada Stock   → Registrar mercancía nueva
+
+
+🏪 HACER UNA VENTA (3 PASOS)
+──────────────────────────────────────────────────────────────
+1. Buscar producto (escribe nombre o código)
+2. Click en el producto para agregarlo
+3. Click en "PROCESAR VENTA"
+
+💡 Tip: Usa + y - para cambiar cantidades
+
+
+➕ AGREGAR PRODUCTO NUEVO
+──────────────────────────────────────────────────────────────
+1. Ir a "Productos"
+2. Click en "+ Nuevo Producto"
+3. Llenar:
+   • Código: Inventa uno (001, 002...) o código de barras
+   • Nombre: Nombre del producto
+   • Precio: Lo que cobras al cliente
+   • Costo: Lo que te costó
+   • Stock: Cuántos tienes
+   • Stock Mínimo: Te avisará cuando llegue a este número
+4. Click en "Guardar"
+
+
+📥 REGISTRAR ENTRADA DE STOCK
+──────────────────────────────────────────────────────────────
+1. Ir a "Entrada Stock"
+2. Buscar producto
+3. Click en "Seleccionar"
+4. Escribir cuántas unidades recibiste
+5. (Opcional) Agregar nota: "Compra a proveedor Juan"
+6. Click en "Registrar Entrada"
+
+
+💾 HACER BACKUP (¡MUY IMPORTANTE!)
+──────────────────────────────────────────────────────────────
+Opción A (Recomendado):
+- Doble click en: backup.bat
+- Se crea automáticamente en carpeta "backups"
+
+Opción B (Manual):
+- Copiar: database\database.sqlite
+- Pegar en USB o nube con fecha: backup-2026-01-14.sqlite
+
+
+🆘 PROBLEMAS COMUNES
+──────────────────────────────────────────────────────────────
+❌ No abre el navegador
+   → Abre manualmente: http://127.0.0.1:8000
+
+❌ Dice "página no disponible"
+   → Verifica que iniciar.bat esté ejecutándose (ventana negra)
+
+❌ Productos no aparecen al buscar
+   → Verifica que estén "Activos" en el módulo Productos
+
+❌ Error después de actualización Windows
+   → Ejecutar: instalar.bat nuevamente
+
+
+📞 SOPORTE
+──────────────────────────────────────────────────────────────
+Desarrollador: _________________________________
+Teléfono/WhatsApp: _____________________________
+Email: _________________________________________
+Fecha de instalación: __________________________
+
+
+⚠️  RECORDATORIOS IMPORTANTES
+──────────────────────────────────────────────────────────────
+☐ Hacer backup cada semana (o diario si tienes muchas ventas)
+☐ Revisar productos con stock bajo cada 2-3 días
+☐ No eliminar productos que ya se vendieron
+☐ No cerrar la ventana negra mientras uses el sistema
+☐ Guardar backup en USB o Drive, no solo en la computadora
+
+
+🎯 RUTINA RECOMENDADA
+──────────────────────────────────────────────────────────────
+AL ABRIR:
+1. Iniciar sistema (iniciar.bat)
+2. Revisar Dashboard
+3. Ver alertas de stock bajo
+
+DURANTE EL DÍA:
+- Usar Punto de Venta normalmente
+
+AL CERRAR:
+- Ver total de ventas del día en Dashboard
+- Anotar productos que se están acabando
+
+CADA SEMANA:
+- Hacer backup (backup.bat)
+- Revisar productos más vendidos
+
+
+═══════════════════════════════════════════════════════════════
+      ✅ ¡Gracias por confiar en POS Lite!
+         Sistema instalado el: ___/___/______
+═══════════════════════════════════════════════════════════════
